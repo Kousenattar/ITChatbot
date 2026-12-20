@@ -1,0 +1,20 @@
+# Frontend dependencies and generated output
+frontend/node_modules/
+frontend/dist/
+
+# Maven output
+IT/target/
+
+# Local environment secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# IDE and operating system files
+.idea/
+**/.idea/
+.DS_Store
+Thumbs.db
